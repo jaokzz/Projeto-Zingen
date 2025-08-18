@@ -1,16 +1,16 @@
-.--py-base {
+.py-base {
     padding-block: var(--py-base);
 }
 
-.--py-lg {
+.py-lg {
     padding-block: var(--py-lg);
 }
 
-.--py-xl {
+.py-xl {
     padding-block: var(--py-xl);
 }
 
-.--px-lg {
+.px-lg {
     padding-inline: var(--px-lg);
 }
     
@@ -20,7 +20,7 @@
 
     margin-inline: auto;
 
-    border: 1px solid white;
+    /* border: 1px solid rgb(255, 13, 13); */
 }
 
 .desktop-only {
@@ -36,8 +36,16 @@
     display: flex;
 }
 
+.items-center {
+    align-items: center;
+}
+
 .gap-1 {
     gap: 1rem;
+}
+
+.gap-1\.5 {
+    gap: 1.5rem;
 }
 
 .grid {

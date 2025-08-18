@@ -26,6 +26,10 @@
     var(--brand-color-primary) 100%
   );
   --btn-color: var(--surface-color);
+
+  -webkit-background-clip: initial;
+  background-clip: initial;
+  color: var(--btn-color);
 }
 
 .btn-sm {
@@ -42,23 +46,33 @@
 }
 
 .btn[aria-label] {
+  position: relative;
+
+  &::before {
+    content: "";
+    position: absolute;
+    border-radius: inherit;
+    inset: 0.09375rem;
+    background-color: var(--bg-color);
+  }
+  &::after {
+    content: attr(aria-label);
+    background-clip: var(--btn-bg-color);
+    -webkit-background-clip: text;
+    background-color: text;
+    color: transparent;
     position: relative;
+    z-index: 1;
+  }
+}
 
-
-    &::before {
-        content: "";
-        position: absolute;
-        border-radius: inherit;
-        inset: 0.09375rem;
-        background-color: var(--bg-color);
-    }
-    &::after {
-        content: attr(aria-label);
-        background-clip: var(--btn-bg-color);
-        -webkit-background-clip: text;
-        background-color: text;
-        color: transparent;
-        position: relative;
-        z-index: 1;
-    }
+@media (width >= 80em) {
+  .btn-sm {
+    padding: 0.75rem 1.5rem;
+    font-size: var(--ff-base);
+  }
+  .btn-lg {
+    padding: 1rem 2rem;
+    font-size: 1.125rem;
+  }
 }
