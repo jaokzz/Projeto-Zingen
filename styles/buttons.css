@@ -34,11 +34,11 @@
 
 .btn-sm {
   padding: 0.5rem 1rem;
-  font-size: var(--ff-sm);
+  font-size: var(--fs-sm);
 }
 .btn-md {
   padding: 0.75rem 1.5rem;
-  font-size: var(--ff-base);
+  font-size: var(--fs-base);
 }
 .btn-lg {
   padding: 1rem 2rem;
@@ -49,17 +49,18 @@
   position: relative;
 
   &::before {
-    content: "";
+    content: '';
     position: absolute;
     border-radius: inherit;
     inset: 0.09375rem;
     background-color: var(--bg-color);
   }
+
   &::after {
     content: attr(aria-label);
-    background-clip: var(--btn-bg-color);
+    background: var(--btn-bg-color);
     -webkit-background-clip: text;
-    background-color: text;
+    background-clip: text;
     color: transparent;
     position: relative;
     z-index: 1;
@@ -69,9 +70,9 @@
 @media (width >= 80em) {
   .btn-sm {
     padding: 0.75rem 1.5rem;
-    font-size: var(--ff-base);
+    font-size: var(--fs-base);
   }
-  .btn-lg {
+  .btn-md {
     padding: 1rem 2rem;
     font-size: 1.125rem;
   }
